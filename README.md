@@ -437,12 +437,6 @@ Proprietary - YopLabs
 
 ---
 
-## 📞 Support
-
-For questions or issues:
-- **Email**: dev@yoplabs.com
-- **Documentation**: See `/docs` folder for technical details
-
 ---
 
 ## 🙏 Acknowledgments
